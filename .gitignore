@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+dist
+.env.local
+.env
+data/app.db
+public/generated
+.DS_Store

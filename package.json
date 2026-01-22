@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@gltf-transform/core": "^4.3.0",
+    "@gltf-transform/functions": "^4.3.0",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.5.0",
+    "better-sqlite3": "^12.6.2",
+    "three": "^0.182.0"
+  }
+}
